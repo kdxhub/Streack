@@ -1,20 +1,9 @@
 
 theme: jekyll-theme-cayman
 name: "栈流 Streack"
-description: "纯净养老MC服务器"
+description: " "
 
-# Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
-#google_analytics: 
-
-# Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
-# Used for Sitemap.xml and your RSS feed
-url: 'https://kdxiaoyi.top'
-
-# If you're hosting your site at a Project repository on GitHub pages
-# (http://yourusername.github.io/repository-name)
-# and NOT your User repository (http://yourusername.github.io)
-# then add in the baseurl here, like this: "/repository-name"
-# baseurl: 
+url: 'https://mc.kdxiaoyi.top/'
 
 permalink: /:title/
 paginate_path: /page:num/
@@ -32,13 +21,8 @@ kramdown:
     # Use existing pygments syntax highlighting css
     css_class: 'highlight'
 
-# Set the Sass partials directory, as we're using @imports
-#sass:
-#  style: :expanded # You might prefer to minify using :compressed
-
 # Use the following plug-ins
 plugins:
-  - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
   - jekyll-paginate
 

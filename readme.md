@@ -1,3 +1,2 @@
-# 此仓库已迁移
-我们已将此仓库迁移至[@StreackMC](https://github.com/StreackMC)名下
-有关Gitee.com的仓库迁移，我们也正在筹划。
+# 栈流 Streack (Legacy)
+此仓库是[栈流 Streack 开放代码](https://github.com/orgs/StreackMC/repositories)的旧仓库，目前此仓库已停止使用，并将存量代码全量迁移到 [@StreackMC](https://github.com/orgs/StreackMC/) 组织账号中。
